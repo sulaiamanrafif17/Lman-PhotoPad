@@ -1,11 +1,21 @@
-# PhotoPad
+# Lman PhotoPad
+
+[![Build dan pengujian Windows](https://github.com/sulaiamanrafif17/Lman-PhotoPad/actions/workflows/windows.yml/badge.svg?branch=main)](https://github.com/sulaiamanrafif17/Lman-PhotoPad/actions/workflows/windows.yml)
 
 Kurasi foto di Windows dengan gamepad, keyboard, atau mouse. Buka satu folder, bandingkan dua foto, pulihkan salah hapus, dan ekspor foto yang tersisa ke drive pilihan. Analisis ketajaman dan gerakan berjalan lokal tanpa unggahan atau kunci API.
+
+## Unduh aplikasi Windows
+
+1. Masuk ke GitHub dan buka [Windows build and tests](https://github.com/sulaiamanrafif17/Lman-PhotoPad/actions/workflows/windows.yml).
+2. Pilih proses terbaru yang berhasil di cabang `main`. Di bagian **Artifacts**, unduh **PhotoPad-windows-x64**.
+3. Ekstrak arsip unduhan. Di dalamnya ada paket aplikasi `.zip` dan kode pemeriksa `.sha256`. Ekstrak paket aplikasi ke folder pilihanmu.
+
+Jika arsip di GitHub Actions sudah kedaluwarsa, ikuti [cara membangun dari kode sumber](#membangun-dari-kode-sumber). **Code → Download ZIP** berisi kode sumber.
 
 ## Mulai
 
 1. Gunakan Windows 10 atau 11 x64 dengan .NET Framework 4.8 dan komponen media Windows. Untuk mencoba pertama kali, gunakan salinan beberapa foto.
-2. Ekstrak seluruh isi paket `PhotoPad-3.9.4-win-x64.zip`. Simpan `PhotoPad.exe.config` di sebelah `PhotoPad.exe`, lalu jalankan aplikasinya. Jika mengunduh kode sumber, ikuti bagian build di bawah.
+2. Pastikan `PhotoPad.exe.config` ada di sebelah `PhotoPad.exe`, lalu jalankan `PhotoPad.exe`.
 3. Seret folder ke jendela. PhotoPad membaca file di tingkat teratas saja. Foto terakhir dan progres disimpan per folder di `%LOCALAPPDATA%\PhotoPad2\Sessions`.
 4. Tekan **F10 → Ekspor / Lanjut** untuk menyalin semua foto yang masih ada di folder. Pilih drive tujuan dan tunggu verifikasi selesai.
 
