@@ -1,0 +1,130 @@
+PHOTOPAD 3.9.4   |   Panduan Windows x64
+
+Ekstrak seluruh ZIP dan buka PhotoPad.exe. Biarkan PhotoPad.exe.config berada di folder yang sama. Seret satu folder atau foto dari File Explorer. Bisa juga seret folder ke ikon EXE. File dibaca langsung dari folder itu tanpa subfolder. Gunakan salinan kerja, terutama untuk kartu kamera. Jangan gunakan dua versi pada folder yang sama.
+
+TAMPILAN KURASI 3.9
+Foto tetap di tengah jendela. Ulasan tampil di kanan. Saat ruang sempit, tekan A atau I untuk membuka ulasan. Dalam mode Banding, nama foto di kiri dan kanan tampil di atas gambar. Garis putih di deretan thumbnail menandai foto aktif. Garis berwarna menunjukkan hasil analisis teknis.
+Di bilah atas, F2 mengatur stik, F3 mengatur tata letak, F11 membuka layar penuh, dan F10 menyimpan hasil kurasi serta membuka pilihan ekspor. F4 atau Selera membuka pengaturan fokus dan audit. Tekan Tab atau Shift+Tab untuk memilih tombol, lalu Enter atau Spasi untuk mengaktifkannya. Klik yang dilepas di luar tombol dibatalkan.
+Saat pemindaian berjalan, klik indikator di kiri atau tekan P untuk menjeda dan melanjutkan. Setelah pemindaian selesai, indikator menampilkan jumlah foto yang dilihat.
+
+KURASI 3.9
+J atau klik Auto / Manual untuk beralih antara rekomendasi teknis dan keputusan sendiri. K atau Back + atas menandai Simpan. R atau Back + bawah menandai Lewati. Ulangi pilihan yang sama untuk membatalkan. S dan L pada thumbnail adalah keputusan manual, warna bingkai adalah hasil analisis.
+U membuka Belum dipilih (belum diputuskan). Belum dilihat menampilkan foto yang belum pernah tampil. Jumlahnya berkurang saat foto dibuka. Jika filter kosong pilih Semua. Hapus, Undo dan Redo mengikuti filter aktif. Redo di luar filter meminta kamu memilih Semua. Navigasi langsung dengan G, bar atau pintasan awal/tengah/akhir keluar dari filter.
+F atau Back + R3 memperbesar wajah utama ke 100%. Tekan lagi untuk Fit. Untuk cache lama, lokasi wajah dihitung saat pertama diminta. Jika tidak ditemukan, gunakan R3 untuk zoom biasa. L3 tetap untuk membandingkan. Foto referensi dilewati saat menelusuri sisi kanan.
+Simpan manual meminta konfirmasi tambahan sebelum Hapus atau Redo. A / Enter melanjutkan, B / Esc membatalkan. Lewati tidak memindahkan file.
+Isi file diperiksa lewat SHA-256 sebelum pemindahan. Pemeriksaan ini dapat menambah waktu pada drive lambat. Riwayat lama tanpa hash memakai patokan pertama saat file diperiksa. Sesi utama yang rusak dipulihkan dari salinan valid jika tersedia. Jangan kosongkan _Trash saat masih memerlukan Undo.
+
+MENYELESAIKAN KURASI
+
+Klik Selesai & Simpan atau tekan F10. PhotoPad menyimpan progres dan membacanya kembali, lalu membuat arsip lokal baru. Jendela ringkasan menunjukkan jumlah foto tersisa, jumlah di Sampah, dan jumlah foto tersisa yang belum dilihat. Satu pasangan JPEG dan RAW dihitung sebagai satu foto, tetapi kedua nama muncul dalam daftar file.
+PhotoPad mencocokkan nama, ukuran dan waktu modifikasi file dengan catatan sesi. Jika ada perbedaan atau drive tidak tersedia, aplikasi menampilkan peringatan. Pilih Kembali ke foto untuk memeriksa atau Tutup PhotoPad untuk menutup aplikasi. Penutupan biasa lewat X atau Alt+F4 memeriksa penyimpanan progres. Ctrl+S menyimpan dan memeriksa progres tanpa membuat arsip final.
+Setiap arsip final ada di %LOCALAPPDATA%\PhotoPad2\Sessions\Final di bawah folder sesi dan waktu penyimpanan. Lokasi lengkap bisa disalin dari jendela ringkasan. Arsip berisi ringkasan, sesi.xml, pilihan.json, tersisa.txt, dan sampah.txt. Arsip tidak berisi salinan foto. Simpan salinan foto asli di drive terpisah bila perlu. Menyelesaikan sesi tidak mengosongkan _Trash dan tidak mengunci keputusan kurasi.
+
+ULASAN CERDAS 3.9
+A atau I menampilkan ulasan ringkas berbahasa Indonesia. D membuka atau menutup rincian. Tombol Selanjutnya tersedia bila ruang sempit. Lencana ungu menunjukkan foto pilihan dalam rangkaian, sedangkan gembok menunjukkan Simpan manual.
+Perkiraan Solo, Duo, Trio, Kuartet, atau Grup (5 ke atas) berasal dari wajah yang terlihat, bukan identitas atau jumlah pasti orang. Penonton, layar panggung, profil, wajah tertutup, dan cahaya minim bisa memengaruhi hasil. Tanpa wajah yang terbaca, komposisi belum pasti. Penilaian ketajaman wajah mengacu pada wajah utama saja.
+Foto lama langsung memakai jumlah wajah dari cache. Saat foto dengan beberapa wajah dibuka, PhotoPad mencoba memperbarui perkiraan lokal dengan menyaring wajah yang lebarnya di bawah 45% wajah terbesar. Foto aktif diperiksa lagi per bagian hingga sisi panjang 3.200 piksel. Jika wajah yang terbaca lebih sedikit, jumlah awal tetap digunakan. Rincian pembaruan ini disimpan dalam memori selama sesi. Label komposisi tidak menentukan warna atau mengubah file.
+Simpan (K) dan Lewati (R) adalah pilihan manual. F atau Back + R3 membuka wajah. L3 membandingkan dua foto.
+
+GETARAN STIK
+F2 membuka pengaturan Getaran stik dan Tes getaran. Aktif secara default untuk XInput atau Windows Gamepad yang mendukung motor. Klik Simpan untuk mengingat pilihan.
+Hapus berhasil = satu getaran kuat. Undo berhasil = satu getaran pendek. Navigasi ke foto terakhir di daftar utama = dua getaran pendek. Tes getaran memakai pola terakhir tanpa mengubah file. Getaran dihentikan saat aplikasi kehilangan fokus, ditutup atau stik terdeteksi putus.
+
+LAYOUT DAN NAVIGASI
+
+Klik Layout atau tekan F3. Seret penggeser atau ketik persentase untuk melihat perubahan langsung. Simpan untuk menyimpan pilihan, Batal untuk kembali, Reset untuk mengatur semua ke 100%. F2 tetap menyediakan preset skala UI dan pilihan gamepad.
+- Atur skala UI, ukuran teks kamera dan nama file, ukuran teks review, serta lebar maksimal komentar. Pada jendela sempit, skala dibatasi agar tombol tetap muat.
+- Atur lebar dan tinggi area foto secara terpisah. Foto selalu di tengah. Mode Fit mempertahankan rasio asli, sehingga sisi yang paling membatasi menentukan ukuran foto. F11 mengabaikan batas area foto.
+- Atur lebar dan tinggi thumbnail. Tinggi 0% menyembunyikannya. Ukuran jendela juga bisa diubah dengan menyeret tepi setelah keluar dari mode maksimal. Ukuran terakhir disimpan saat aplikasi ditutup.
+
+Bar kanan bawah menunjukkan posisi dalam urutan foto. Angka Dilihat menghitung foto yang sudah tampil. Klik atau seret bar, lihat nomor dan nama tujuan, lalu lepaskan. Selama menyeret, gunakan roda mouse atau panah kiri dan kanan untuk menggeser satu nomor. Esc membatalkan lompatan.
+Klik Ke G, nama file, atau tekan G untuk mengetik nomor dan menekan Enter. Dialog ini juga menyediakan tombol Awal, Tengah, Akhir. Navigasi ini mengikuti nomor semua foto dan melepaskan filter kategori.
+Awal     Home    atau tahan Back lalu D-pad kiri
+Tengah   M       atau tahan Back lalu klik analog kiri (L3)
+Akhir    End     atau tahan Back lalu D-pad kanan
+
+HAPUS DAN PULIHKAN
+Hapus memindahkan file asli dari lokasi awal ke subfolder _Trash di folder pilihan. PhotoPad memeriksa lokasi asal, ukuran dan waktu modifikasi file tujuan setelah pemindahan. Foto tidak dihapus permanen. Tekan X untuk Undo atau buka Sampah untuk memulihkan. Jika ada konflik nama, tidak ada file yang ditimpa. Jangan kosongkan _Trash selama masih perlu Undo.
+
+TAMPILAN DAN GAMEPAD
+
+F2 atau klik indikator stik di kanan atas. Ukuran Otomatis mengikuti lebar dan tinggi jendela. Pilih Ringkas untuk ruang foto ekstra, Besar atau Ekstra besar untuk teks lebih besar. Ukuran dibatasi agar kontrol muat di layar.
+Foto tetap di tengah saat review aktif. Nama, posisi dan data kamera ada di bawah foto. A atau I mengatur komentar berbahasa Indonesia. Saat ruang samping sempit atau saat membandingkan, klik label + atau tekan A atau I untuk membuka komentar yang diringkas. F11 untuk tampilan bersih.
+
+Gunakan Otomatis agar PhotoPad mencari gamepad tanpa perlu restart. Prioritas XInput, Windows Gamepad, Raw Game Controller, lalu joystick Windows. Satu perangkat bisa muncul beberapa kali. Aplikasi memakai satu sumber pada satu waktu. Jika dipilih manual, aplikasi menunggu perangkat itu. Stik yang dikenali sebagai Xbox 360 lewat XInput dapat dipakai langsung. Driver atau mode input yang sesuai tetap diperlukan.
+Saat stik terputus, PhotoPad membatalkan hitungan tahan tombol. Lepaskan tombol dan trigger setelah terhubung kembali. Kalau receiver tetap terbaca aktif oleh Windows walau stik mati, notifikasi dapat terlambat atau tidak muncul.
+Untuk stik nonstandar, pilih Raw atau Joystick. Lihat nomor tombol dengan menekannya satu per satu. Gunakan preset sebagai titik awal. Nonaktifkan sumbu dan tombol yang tidak dipakai, lalu periksa terutama B, A, X, dan Y sebelum menyimpan. Pada sumber ini perubahan file lewat stik dikunci sampai pemetaan dikonfirmasi. Zoom pada sumber generik memakai tombol digital. Beberapa model yang sama bisa berbagi pemetaan bila Windows tidak memberikan ID unik. F2 dan Deteksi untuk memperbarui daftar.
+
+CONCERT / PERFORMANCE   •   P0   •   KONSERVATIF
+
+Pemindaian otomatis berjalan lokal saat folder dibuka. Satu foto diproses dalam satu waktu, diawali dari foto aktif dan sekitarnya. Tidak ada unggahan atau API internet. Jumlah Scan berbeda dari Dilihat. Membuka folder besar atau drive lambat dapat memakan waktu. P untuk jeda atau lanjut. Foto yang sedang diproses boleh selesai setelah dijeda. Pemindaian dilanjutkan dari cache ketika folder dibuka kembali. Jika file berubah dari luar aplikasi, tekan F5 untuk memuat ulang. Cache memakai nama, ukuran, dan waktu perubahan. Hasil gagal dicoba lagi saat folder dibuka ulang.
+
+BIRU / Simpan       Detail teknis terlihat cukup tajam.
+KUNING / Tinjau   Periksa fokus, potensi gerak, atau salinan identik.
+MERAH / Sisihkan    Detail sangat lunak dengan bukti kuat dan alternatif serupa yang jauh lebih tajam.
+ABU / Belum pasti Menunggu pemindaian, file gagal dibaca, atau detail tidak cukup.
+Apa pun warnanya, tidak ada penghapusan, pemindahan, atau penulisan metadata oleh pemindai. Penghapusan hanya dilakukan atas perintah manual.
+Klik warna untuk membatasi navigasi LB/RB ke kategori itu. Semua mengembalikan navigasi biasa. Klik thumbnail untuk membuka langsung. D-pad atas/bawah melompat ke Tinjau atau Sisihkan. Tombol A atau I mengatur tampilan komentar. F11 untuk layar penuh.
+
+L3 atau C mengunci pembanding di kiri. Foto aktif tetap di kanan. Jika foto aktif adalah Best Shot, pembandingnya alternatif berikutnya. Bila pasangan belum tersedia, aplikasi memberi tahu dan memakai foto sebelah. L3 lagi untuk keluar. Rekomendasi dapat berubah saat analisis berlanjut.
+
+SELERA PRIBADI
+K atau Back + D-pad atas = Simpan. R atau Back + D-pad bawah = Lewati. Tekan pilihan sama untuk membatalkan. Ini umpan balik per folder, tidak memindahkan file. Keputusan eksplisit memengaruhi pemilihan Best Shot dan mencegah saran merah untuk foto yang ditandai Simpan. Setelah tiga contoh sejenis, toleransi ketajaman menyesuaikan secara terbatas. Lewat, hapus, Undo, dan Redo tidak dipakai untuk belajar. Tombol Back tanpa kombinasi tetap membuka Sampah.
+
+BATASAN
+Penilaian memakai pratinjau hingga 1280 piksel, perbandingan kontras tepi beberapa skala dan arah, serta pendeteksi wajah lokal Windows. Yang dinilai adalah area wajah utama bila terlihat cukup besar, atau area tengah bila tidak ada wajah yang dapat dinilai. Tidak ada pengenalan identitas. Periksa dengan R3 sebelum mengambil keputusan.
+Gerak lokal dan goyangan kamera adalah perkiraan pola blur. EXIF shutter lambat hanya petunjuk pendukung. Cahaya panggung, warna, mata terpejam dan latar gelap tidak memiliki penalti tersendiri. Siluet, asap, pose artistik, gerakan tangan, dan cahaya latar tetap bisa membingungkan analisis.
+Duplikat identik dicari dalam satu folder berdasarkan isi file. Bila berpasangan, JPEG mewakili RAW. Kemiripan visual membandingkan hingga 10 posisi sebelumnya dalam urutan nama, dengan waktu pengambilan berdekatan bila tersedia. Best Shot memperhitungkan ketajaman, gerak dan masukan, bukan penilaian ekspresi atau nilai artistik. Cache dan preferensi disimpan lokal dalam folder sesi, tanpa menyimpan foto wajah.
+
+PROGRES OTOMATIS
+PhotoPad 3.9.4 membuka kembali folder dan foto terakhir saat dijalankan tanpa argumen.
+Posisi aktif dan foto yang sudah dilihat disimpan secara lokal per folder, biasanya dalam setengah detik dan saat aplikasi ditutup. Tunggu indikator Tersimpan sebelum mematikan paksa komputer.
+Jika drive lepas, sambungkan kembali dengan huruf drive yang sama lalu klik Lanjutkan. Jika nama foto berubah atau foto sudah dipindahkan, aplikasi memilih foto berikutnya menurut urutan nama atau foto paling akhir.
+Membuka file tertentu secara langsung akan mendahulukan file itu. Saat keluar dari Sampah, aplikasi mengingat posisi di daftar foto utama.
+
+KONTROL STANDAR
+LB = foto sebelumnya (kiri). RB = foto berikutnya (kanan). Tahan untuk melaju.
+D-pad kiri dan kanan juga berpindah foto. F2 menyediakan preset WGP12 untuk mode Raw PS3 Controller. LB dan RB memakai tombol 7 dan 8. LT dan RT memakai tombol 9 dan 10.
+F2 menampilkan pemetaan LB dan RB. Bila ID Raw berubah dan hanya ada satu stik dengan model yang sama, navigasi tetap aktif. Jika muncul permintaan pemetaan, periksa tombol di F2 dan simpan sebelum menggunakan aksi file.
+B tahan 0,7 detik                 Pindahkan ke _Trash di folder yang sama.
+X / Y                             Undo / Redo. Jika foto target Redo berbeda, periksa lalu tekan Y lagi.
+Back / Select                     Buka atau tutup Sampah. A memulihkan item di Sampah.
+A                                 Tampilkan atau sembunyikan komentar review. Di awal, lanjutkan folder terakhir.
+LT / RT                           Perkecil / perbesar satu tingkat. Lepaskan tiap kali.
+R3                                Fit atau 100%. Geser dengan analog kanan saat zoom.
+L3                                Bandingkan dengan Best Shot. LB/RB mengganti foto kanan. L3 keluar.
+Start                             Layar penuh. Tekan lagi untuk kembali.
+
+MOUSE DAN KEYBOARD
+Ctrl+O buka folder, F5 pindai ulang, panah kiri/kanan navigasi, Delete meminta konfirmasi.
+Ctrl+Z dan Ctrl+Y untuk Undo dan Redo. T membuka Sampah. Enter memulihkan.
+Klik ganda pada detail untuk zoom ke titik tersebut. Seret untuk menggeser, roda mouse atau +/- untuk zoom. 0 untuk Fit.
+C membandingkan, I menampilkan review, F11 layar penuh. Esc keluar dari mode aktif.
+
+CATATAN
+- Untuk satu JPEG dan satu RAW bernama dasar sama, JPEG menjadi tampilan dan kedua file dipindahkan bersama setelah konfirmasi A atau Enter. B atau Esc membatalkan. XMP tidak dipindah.
+- RAW ARW/CR3/NEF/CR2/DNG memakai codec Windows atau pratinjau JPEG tertanam jika tersedia. 100% mengacu pada piksel gambar yang berhasil dibuka. HEIC/HEIF/WebP memakai Windows atau FFmpeg opsional melalui PHOTOPAD_FFMPEG atau PATH. Tidak ada codec tambahan dalam ZIP.
+- Histogram luminans diambil dari sampel gambar yang ditampilkan. EXIF bergantung pada decoder. Estimasi waktu kurasi muncul setelah tiga foto baru dilihat jika ruang bilah mencukupi. Dilihat berarti pratinjau berhasil dimuat.
+- Cache gambar maksimal sekitar 512 MiB di luar memori proses dan decoder. Fit memakai pratinjau hingga 2.000 piksel di sisi panjang. Perbesaran memuat resolusi asli yang tersedia.
+- Sesi mengikuti lokasi folder di %LOCALAPPDATA%\PhotoPad2\Sessions. Jika pemindahan terputus, buka lagi folder yang sama untuk mencoba pemulihan. Bila ada konflik, periksa kedua lokasi sebelum mengubah file. Jangan kosongkan _Trash selama masih memerlukan Undo.
+- File di _Trash masih memakai ruang disk. Aplikasi tidak menghapus permanen. Pemulihan manual melalui Sampah mengosongkan daftar Redo.
+
+
+
+
+
+
+EKSPOR FOTO
+Tekan F10, pilih Ekspor / Lanjut, pilih folder tujuan, lalu konfirmasi. Semua foto tersisa (termasuk pasangan RAW) disalin ke subfolder baru. Catatan menyimpan arsip sesi lokal saat F10 ditekan. Sampah tidak disalin. Tunggu verifikasi SHA-256 selesai sebelum mengeluarkan drive. Jika dibatalkan atau gagal, folder .partial belum lengkap. Sambungkan drive, pilih Ekspor / Lanjut, lalu pilih folder .partial dari versi 3.8 atau lebih baru, atau folder induknya. Pastikan sumber dan seleksi tetap sama. PhotoPad memeriksa ulang SHA-256 foto yang sudah utuh. Foto yang terputus disalin lagi dari awal. Fragmen sementara disimpan terpisah di folder berakhiran .partial-interrupted-... agar tidak ikut terkirim. Jika salinan yang sudah ada rusak, pindahkan file tersebut ke luar .partial sebelum melanjutkan. Jangan pilih drive yang belum stabil. Ekspor lama dari versi 3.7 tidak menyimpan penanda sesi.
+
+SELERA DAN AUDIT  /  F4
+Pada pembukaan pertama folder yang memiliki hasil final terverifikasi, PhotoPad menghitung profil dari foto yang sudah dilihat, yang tersisa dan yang ada di Sampah. Pilihan K dan R didahulukan. Profil disimpan lokal dan berlaku lintas folder. Untuk mengganti profil, buka F4, Pelajari sesi ini, lalu Terapkan setelah selesai meninjau. Untuk nilai manual matikan Pakai profil pribadi. Nol mengembalikan ambang dasar. Profil mengubah rekomendasi fokus saja. Ekspresi dan gestur tetap kamu nilai sendiri.
+Toleransi diambil dari median selisih skor fokus terhadap ambang dasar pada pilihan yang agak lunak (maksimal 7 poin). Foto dengan jejak gerak atau detail keseluruhan rendah tidak dipakai untuk menghitung median. Butuh minimal 30 foto tersimpan dan 15 disisihkan yang valid. Perlu minimal 10 contoh lunak dan sedikitnya 10% dari foto tersimpan untuk melonggarkan batas.
+F4 menampilkan log sejak aplikasi dibuka. P95 berarti 95% permintaan yang berhasil tampil siap dalam waktu tersebut atau lebih cepat, termasuk cache. Berkas audit38.tsv di %LOCALAPPDATA%\PhotoPad2\Sessions merekam waktu UTC, durasi dalam milidetik, jumlah, dan kode galat tanpa nama foto. Saat log melewati 2 MiB, satu arsip .previous dipertahankan. Untuk export_ok, dua kolom angka setelah durasi berarti jumlah file baru dan jumlah file yang dipakai kembali.
+
+FANTECH WGP12 DAN PROFIL KUSTOM
+Pilih F2 → Otomatis → Standar · Xbox / WGP12 atau Fantech WGP12 · 3.8 (Raw) → Simpan. Mode XInput memakai tombol standar. Dalam mode Raw PS3 15 tombol WGP12, PhotoPad memakai hasil kalibrasi stik. Peralihan mode mengikuti deteksi Windows saat sumber diatur ke Otomatis.
+
+LB dan RB berpindah foto. LT dan RT mengatur zoom. Tahan B 0,7 detik untuk memindahkan satu foto ke _Trash. Lepaskan sebelum menghapus foto berikutnya. X memulihkan foto (Undo). Y mengulangi penghapusan (Redo). Untuk foto yang dilindungi, ikuti konfirmasi. Keluar dari Banding sebelum menghapus.
+
+Profil kustom — atur tombol, isi Nama profil kustom, klik Simpan profil. Pilih kembali namanya di F2 lalu Simpan. Tombol Simpan biasa menerapkan setelan aktif tanpa menimpa profil bernama. Profil standar tersedia untuk XInput dan Windows Gamepad. Profil Raw disimpan terpisah sesuai susunan tombol. Foto dan riwayat kurasi tidak termasuk dalam profil.

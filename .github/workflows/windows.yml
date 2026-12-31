@@ -1,0 +1,29 @@
+name: Windows build and tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Compile, run isolated tests and package
+        shell: cmd
+        run: call build.cmd -Test -Package
+      - name: Save Windows package
+        uses: actions/upload-artifact@v4
+        with:
+          name: PhotoPad-windows-x64
+          if-no-files-found: error
+          path: |
+            dist/*.zip
+            dist/*.sha256
